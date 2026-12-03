@@ -1,0 +1,11 @@
+route_id,origin,destination,distance_km
+1,Johannesburg,Pretoria,58
+2,Johannesburg,Durban,560
+3,Johannesburg,Cape Town,1400
+4,Johannesburg,Gqeberha,1050
+5,Johannesburg,Bloemfontein,400
+6,Johannesburg,Polokwane,320
+7,Johannesburg,Mbombela,330
+8,Durban,Cape Town,1600
+9,Pretoria,Durban,620
+10,Johannesburg,East London,970

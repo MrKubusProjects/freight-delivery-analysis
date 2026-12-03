@@ -1,0 +1,11 @@
+route,distance_km,shipments,on_time_pct,cost_per_km
+Johannesburg - Cape Town,1400,360,72.2,30.9
+Johannesburg - Gqeberha,1050,331,75.2,30.43
+Johannesburg - East London,970,344,77.3,30.75
+Durban - Cape Town,1600,221,77.4,31.12
+Johannesburg - Bloemfontein,400,711,80.2,30.89
+Pretoria - Durban,620,455,80.2,30.69
+Johannesburg - Durban,560,1084,80.3,31.17
+Johannesburg - Polokwane,320,615,80.7,31.14
+Johannesburg - Mbombela,330,457,82.7,31.36
+Johannesburg - Pretoria,58,1302,84.7,34.61
